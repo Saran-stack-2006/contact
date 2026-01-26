@@ -1,12 +1,12 @@
-# 📇 Contact Management System
+ Contact Management System
 
-## 📌 Project Description
+   Project Description
 A Python-based Contact Management System using dictionaries and functions.
 It supports adding, searching, updating, deleting contacts with file storage.
 
 ---
 
-## 🚀 Features
+ Features
 - Add new contacts with validation
 - Search contacts (partial match)
 - Update & delete contacts
@@ -15,8 +15,7 @@ It supports adding, searching, updating, deleting contacts with file storage.
 - Menu-driven interface
 
 ---
-
-## 🛠️ Technologies Used
+ Technologies Used
 - Python
 - Dictionaries
 - Functions
@@ -24,6 +23,5 @@ It supports adding, searching, updating, deleting contacts with file storage.
 
 ---
 
-## ▶️ How to Run
-```bash
+How to Run
 python contacts_manager.py
